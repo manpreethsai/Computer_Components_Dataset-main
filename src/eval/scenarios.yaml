@@ -1,0 +1,35 @@
+- name: gaming_1080p_1000
+  message: "Gaming PC for 1080p with a $1000 budget."
+  feedback: null
+  expect:
+    needs_gpu: true
+    max_budget: 1000
+    min_components: 7
+
+- name: office_500
+  message: "Office and email PC for $500."
+  feedback: null
+  expect:
+    needs_gpu: false
+    max_budget: 500
+    min_components: 6
+
+- name: dev_workstation
+  message: "Development workstation with 32GB RAM and $1800 budget."
+  feedback: null
+  expect:
+    min_ram_gb: 32
+    max_budget: 1800
+    min_storage_gb: 256
+
+- name: infeasible_4k_600
+  message: "4K gaming PC for $600."
+  feedback: null
+  expect:
+    allow_infeasible: true
+
+- name: feedback_revision
+  message: "Gaming PC around $1200 for 1440p."
+  feedback: "Please use a cheaper case and add more SSD storage."
+  expect:
+    min_components: 7

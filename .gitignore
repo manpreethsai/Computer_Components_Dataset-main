@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+logs/
+*.egg-info/
+.DS_Store
+PC_CONFIG_AGENT_PLAN.md
+Agentic AI Assignment - IA - Custom Agent (Gen AI).docx
