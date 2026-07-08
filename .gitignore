@@ -5,6 +5,7 @@ __pycache__/
 .venv/
 venv/
 logs/
+.tools/
 *.egg-info/
 .DS_Store
 PC_CONFIG_AGENT_PLAN.md
